@@ -52,6 +52,7 @@ ${articles.join('\n')}
 - https://blog.ashesborn.cloud/benchmark
 - https://blog.ashesborn.cloud/about
 - https://blog.ashesborn.cloud/friends
+- [Nightmark](https://blog.ashesborn.cloud/nightmark) — Your sleep timer stops at a fixed minute. Nightmark stops when your room goes quiet, then hands off to Shortcuts to pause the audio you already use. · md: https://blog.ashesborn.cloud/nightmark.md
 
 ## Contact
 hello@ashesborn.cloud

@@ -46,4 +46,17 @@ for (const post of canonicalPosts) {
 const fullCorpus = `# Ashes Born — full corpus\n> Complete markdown of every published article, newest first. Each section is one article; its\n> canonical HTML URL is on the first line. Index: https://blog.ashesborn.cloud/llms.txt\n\n---\n\n${sections.join('\n\n---\n\n')}\n`;
 const fullCorpusPath = path.join(outputDirectory, 'llms-full.txt');
 fs.writeFileSync(fullCorpusPath, fullCorpus);
+
+const nightmarkMarkdownSource = path.join(root, 'app', 'nightmark', 'nightmark.md');
+if (fs.existsSync(nightmarkMarkdownSource)) {
+  fs.writeFileSync(path.join(outputDirectory, 'nightmark.md'), fs.readFileSync(nightmarkMarkdownSource, 'utf8'));
+}
+
+const nightmarkHtmlSource = path.join(outputDirectory, 'nightmark.html');
+if (fs.existsSync(nightmarkHtmlSource)) {
+  const nightmarkHtmlDir = path.join(outputDirectory, 'nightmark');
+  fs.mkdirSync(nightmarkHtmlDir, { recursive: true });
+  fs.writeFileSync(path.join(nightmarkHtmlDir, 'index.html'), fs.readFileSync(nightmarkHtmlSource, 'utf8'));
+}
+
 console.log(`md-exports: ${published.length} posts, llms-full.txt ${Buffer.byteLength(fullCorpus, 'utf8')} bytes`);

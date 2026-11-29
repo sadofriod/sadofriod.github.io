@@ -1,0 +1,316 @@
+.nightmark-shell {
+  width: 100%;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 28px 20px 72px;
+  color: var(--ink);
+}
+
+@media (min-width: 900px) {
+  .nightmark-shell {
+    padding: 44px 32px 96px;
+  }
+}
+
+.nightmark-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+  font-family: var(--brutal-mono);
+  font-size: 0.8rem;
+}
+
+.nightmark-hero {
+  background: var(--yellow);
+  border: var(--brutal-border);
+  border-radius: 4px;
+  box-shadow: var(--brutal-shadow);
+  padding: 28px 24px;
+  margin-bottom: 28px;
+}
+
+.nightmark-kicker {
+  display: inline-block;
+  margin: 0 0 10px;
+  font-family: var(--brutal-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.nightmark-h1 {
+  margin: 0 0 14px;
+  font-size: clamp(2rem, 5vw, 3.1rem);
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+}
+
+.nightmark-lead {
+  margin: 0 0 22px;
+  max-width: 68ch;
+  font-size: 1.08rem;
+  line-height: 1.65;
+}
+
+.nightmark-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.nightmark-meta-note {
+  font-family: var(--brutal-mono);
+  font-size: 0.78rem;
+  opacity: 0.85;
+}
+
+.nightmark-grid {
+  display: grid;
+  gap: 48px 24px;
+  margin-bottom: 48px;
+}
+
+@media (min-width: 760px) {
+  .nightmark-grid--two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.nightmark-section {
+  background: var(--paper);
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 4px;
+  padding: 24px;
+  margin-bottom: 48px;
+}
+
+.nightmark-grid .nightmark-section {
+  margin-bottom: 0;
+}
+
+.nightmark-section--blue {
+  background: var(--blue);
+}
+
+.nightmark-section--mint {
+  background: var(--mint);
+}
+
+.nightmark-section--pink {
+  background: var(--pink);
+}
+
+.nightmark-h2 {
+  margin: 0 0 14px;
+  font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.nightmark-p {
+  margin: 0 0 14px;
+  font-size: 1rem;
+  line-height: 1.68;
+}
+
+.nightmark-p:last-child {
+  margin-bottom: 0;
+}
+
+.nightmark-callout {
+  margin: 16px 0 0;
+  padding: 12px 14px;
+  border-left: 5px solid var(--ink);
+  background: rgba(255, 255, 255, 0.7);
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+.nightmark-list,
+.nightmark-steps {
+  margin: 0 0 14px;
+  padding-left: 22px;
+  line-height: 1.68;
+}
+
+.nightmark-list li,
+.nightmark-steps li {
+  margin-bottom: 10px;
+}
+
+.nightmark-list li:last-child,
+.nightmark-steps li:last-child {
+  margin-bottom: 0;
+}
+
+.nightmark-code {
+  display: inline-block;
+  padding: 1px 6px;
+  border: 1.5px solid var(--ink);
+  border-radius: 3px;
+  background: #fff;
+  font-family: var(--brutal-mono);
+  font-size: 0.88em;
+}
+
+.nightmark-negations {
+  display: grid;
+  gap: 10px;
+  margin-top: 18px;
+  padding: 16px;
+  border: 1px solid rgba(0, 0, 0, 0.18);
+  border-radius: 4px;
+  background: var(--paper);
+}
+
+.nightmark-negations__title {
+  margin: 0;
+  font-family: var(--brutal-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.nightmark-negations ul {
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.6;
+}
+
+.nightmark-negations li {
+  margin-bottom: 6px;
+}
+
+.nightmark-negations li:last-child {
+  margin-bottom: 0;
+}
+
+.nightmark-faq {
+  display: grid;
+  gap: 16px;
+}
+
+.nightmark-faq__item {
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 4px;
+  background: #fff;
+}
+
+.nightmark-faq__q {
+  margin: 0;
+  padding: 16px 40px 16px 18px;
+  font-size: 1.08rem;
+  line-height: 1.35;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+  position: relative;
+}
+
+.nightmark-faq__q::-webkit-details-marker {
+  display: none;
+}
+
+.nightmark-faq__q::after {
+  content: '+';
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--brutal-mono);
+  font-size: 1.1rem;
+  line-height: 1;
+  opacity: 0.5;
+}
+
+.nightmark-faq__item[open] .nightmark-faq__q::after {
+  content: '\2212';
+}
+
+.nightmark-faq__a {
+  margin: 0;
+  padding: 0 18px 16px;
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
+.nightmark-cta-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  background: var(--yellow);
+  border: var(--brutal-border);
+  border-radius: 4px;
+  box-shadow: var(--brutal-shadow);
+  padding: 26px 24px;
+}
+
+.nightmark-shots {
+  margin-bottom: 48px;
+}
+
+.nightmark-shots__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  justify-items: center;
+}
+
+@media (min-width: 760px) {
+  .nightmark-shots__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.nightmark-shot {
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 4px;
+}
+
+.nightmark-shots__caption {
+  margin: 16px 0 0;
+  font-family: var(--brutal-mono);
+  font-size: 0.78rem;
+  line-height: 1.6;
+  opacity: 0.8;
+  text-align: center;
+}
+
+.nightmark-watch {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 18px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 4px;
+}
+
+.nightmark-footer {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.nightmark-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.nightmark-footer__note {
+  margin: 0;
+  font-family: var(--brutal-mono);
+  font-size: 0.78rem;
+  opacity: 0.75;
+}
